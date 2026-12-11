@@ -1,0 +1,15 @@
+{
+  "name": "temperategrassland-skills",
+  "description": "Composable agent skills for each stage of the software development lifecycle (SDLC).",
+  "owner": {
+    "name": "Charlie",
+    "url": "https://github.com/TemperateGrassland"
+  },
+  "plugins": [
+    {
+      "name": "sdlc-skills",
+      "source": "./plugins/sdlc-skills",
+      "description": "Agent skills for the software development lifecycle. Includes agent-writing-style, the shared writing standard that the other skills use."
+    }
+  ]
+}

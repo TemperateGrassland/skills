@@ -1,0 +1,13 @@
+{
+  "name": "sdlc-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for the software development lifecycle. Includes agent-writing-style, the shared writing standard that the other skills use.",
+  "author": {
+    "name": "Charlie",
+    "url": "https://github.com/TemperateGrassland"
+  },
+  "homepage": "https://github.com/TemperateGrassland/skills",
+  "repository": "https://github.com/TemperateGrassland/skills",
+  "license": "MIT",
+  "keywords": ["writing", "style-guide", "asd-ste100", "sdlc", "documentation"]
+}

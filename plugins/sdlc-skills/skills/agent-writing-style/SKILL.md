@@ -1,6 +1,6 @@
 ---
 name: agent-writing-style
-description: Use when writing or reviewing any prose for engineers or stakeholders: specs, design docs, PRs, commit messages, release notes, runbooks, incident reviews. Other skills include it as their writing standard.
+description: ALWAYS invoke this skill before you write or edit any text for engineers or stakeholders, including pull request descriptions, commit messages, design docs, specs, runbooks, release notes and incident summaries. It sets the required writing standard (ASD-STE100 and Amazon style). Other skills use it as their writing standard.
 ---
 
 # Agent writing style
